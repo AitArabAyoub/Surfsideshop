@@ -1,0 +1,25 @@
+{
+  "public/images/b2.jpg": {
+    "file": "assets/b2-BiETSe74.jpg",
+    "src": "public/images/b2.jpg"
+  },
+  "public/images/hero.png": {
+    "file": "assets/hero-CMYQMgTw.png",
+    "src": "public/images/hero.png"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-CylN8A71.css",
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "name": "app",
+    "names": [
+      "app.css"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-DFwq5eDd.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  }
+}
