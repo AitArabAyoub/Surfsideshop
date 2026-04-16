@@ -1,0 +1,19 @@
+@import "tailwindcss";
+/* body{
+    @apply bg-[#e3e6f3]
+} */
+.container{
+    @apply w-[90%] mx-auto;
+}
+.btn-blue{
+    @apply bg-blue-500 text-white p-2 rounded-md;
+}
+.badge-blue{
+    @apply bg-blue-500 text-white p-1 rounded-md;
+}
+.badge-yellow{
+    @apply bg-yellow-500 text-white p-1 rounded-md;
+}
+input,textarea,select{
+    @apply block p-2 rounded-md border w-full resize-none;
+}
